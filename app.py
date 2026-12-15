@@ -50,4 +50,5 @@ if __name__ == "__main__":
     print("Đăng ký lớp kỹ năng")
     print(dang_ky("L01", "25S1020045"))  # True
     print(dang_ky("L01", "25S1020045"))  # False (trùng)
+    print("Chuyển lớp:", chuyen_lop("25S1020045", "L01", "L03"))
     print("Tổng học phí:", xem_lop())
