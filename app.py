@@ -23,3 +23,5 @@ def chuyen_lop(ma_sv, lop_cu, lop_moi):
 
 if __name__ == "__main__":
     print("Đăng ký lớp kỹ năng")
+    print(dang_ky("L01", "25S1020045"))  # True
+    print(dang_ky("L01", "25S1020045"))  # False (trùng)
